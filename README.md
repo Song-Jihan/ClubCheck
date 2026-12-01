@@ -1,6 +1,7 @@
 # ClubCheck — 동아리 행사·출석 관리
 
 JSP 기초 기술만으로 만든 동아리 행사 등록·참석 신청·출석 관리 웹 애플리케이션입니다.
+
 시연 영상: https://youtu.be/NZAYIzWbrVs
 
 ## 실행 환경
